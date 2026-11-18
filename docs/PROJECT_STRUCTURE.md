@@ -3,6 +3,10 @@
 ```
 KS-PROJECT/
 ├── docs/                    team notes
+├── docker-compose.yaml      PostgreSQL box: docker compose up -d (see DATABASE.md)
+├── .env.example             settings template: copy it to .env
+├── .env                     your real settings (not in Git)
+├── .gitignore               keeps .env out of Git
 ├── mycitygov/               the app
 │   ├── pom.xml              versions + dependencies (see DEPENDENCIES.md)
 │   ├── mvnw, mvnw.cmd       Maven launcher: mvnw.cmd spring-boot:run
@@ -12,12 +16,12 @@ KS-PROJECT/
 │   ├── src/main/java/gr/hua/dit/mycitygov/
 │   │   └── MycitygovApplication.java     starts the app
 │   ├── src/main/resources/
-│   │   ├── application.yaml settings (no passwords)
+│   │   ├── application.yaml settings; database values come from .env
 │   │   ├── templates/       HTML pages
 │   │   └── static/          CSS, images, JS
 │   ├── src/test/java/...    tests: mvnw.cmd test
 │   └── target/              build output (not in Git)
-└── later: national-system/ (fake national system), docker-compose.yaml, .env.example
+└── later: national-system/ (fake national system)
 ```
 
 Git doesn't save empty folders.
