@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="el" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MyCityGov - Citizen</title>
+</head>
+
+<body>
+
+<h1>MyCityGov</h1>
+
+<h2>Πίνακας Πολίτη</h2>
+
+<p>
+    Συνδεδεμένος χρήστης:
+    <strong th:text="${username}"></strong>
+</p>
+
+<h3>Οι υπηρεσίες μου</h3>
+
+<p>Εδώ θα εμφανίζονται τα προσωπικά σας αιτήματα.</p>
+
+<p>Η λειτουργία δημιουργίας αιτημάτων θα προστεθεί.</p>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Αποσύνδεση</button>
+</form>
+
+</body>
+</html>

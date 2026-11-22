@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="el" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MyCityGov - Admin</title>
+</head>
+
+<body>
+
+<h1>MyCityGov</h1>
+
+<h2>Πίνακας Διαχειριστή</h2>
+
+<p>
+    Συνδεδεμένος χρήστης:
+    <strong th:text="${username}"></strong>
+</p>
+
+<h3>Διαχείριση Συστήματος</h3>
+
+<p>Εδώ θα εμφανίζονται οι διαχειριστικές λειτουργίες.</p>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Αποσύνδεση</button>
+</form>
+
+</body>
+</html>

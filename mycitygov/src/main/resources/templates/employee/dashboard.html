@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="el" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>MyCityGov - Employee</title>
+</head>
+
+<body>
+
+<h1>MyCityGov</h1>
+
+<h2>Πίνακας Υπαλλήλου</h2>
+
+<p>
+    Συνδεδεμένος χρήστης:
+    <strong th:text="${username}"></strong>
+</p>
+
+<h3>Διαχείριση Αιτημάτων</h3>
+
+<p>Εδώ θα εμφανίζονται τα αιτήματα του τμήματος.</p>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Αποσύνδεση</button>
+</form>
+
+</body>
+</html>

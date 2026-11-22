@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="el" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyCityGov - Login</title>
+</head>
+
+<body>
+
+<h1>MyCityGov</h1>
+<h2>Σύνδεση χρήστη</h2>
+
+<p>Καλώς ήρθατε στην ψηφιακή πύλη του Δήμου.</p>
+
+<p th:if="${param.error}" style="color:red;">
+    Λανθασμένο email ή password.
+</p>
+
+<p th:if="${param.logout}" style="color:green;">
+    Αποσυνδεθήκατε επιτυχώς.
+</p>
+
+<form th:action="@{/login}" method="post">
+
+    <div>
+        <label for="username">Email:</label>
+
+        <input
+                id="username"
+                type="email"
+                name="username"
+                required>
+    </div>
+
+    <div>
+        <label for="password">Password:</label>
+
+        <input
+                id="password"
+                type="password"
+                name="password"
+                required>
+    </div>
+
+    <button type="submit">
+        Σύνδεση
+    </button>
+
+</form>
+
+</body>
+</html>
