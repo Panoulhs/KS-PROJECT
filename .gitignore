@@ -1,1 +1,13 @@
+
+# Environment variables and passwords
 .env
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java / Maven build files
+**/target/
+
+# VS Code
+.vscode/
