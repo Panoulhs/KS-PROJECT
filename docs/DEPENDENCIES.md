@@ -15,10 +15,11 @@ Made with Spring Initializr (start.spring.io), 18 Nov 2026. Add a line when you 
 - **Validation**: checks input (`@NotBlank`, `@Email`)
 - **Actuator**: health check at `/actuator/health`
 - **DevTools**: auto-restart while coding
+- **Spring Security**: login/logout, URL rules per role, BCrypt passwords (added 22 Nov, area 2)
 - `*-test` starters: testing tools (JUnit, Mockito, MockMvc)
 
 ## Later
-- **Spring Security**: login, roles (area 2)
+- **Security test**: log in as a role inside tests (area 4)
 - **SpringDoc OpenAPI**: Swagger page (area 4)
 - **HTTP Client**: calls to the national system (area 3)
 - **Testcontainers**: throwaway database for tests (area 4)
