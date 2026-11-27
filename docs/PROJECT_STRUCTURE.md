@@ -36,16 +36,16 @@ Git doesn't save empty folders.
 ## Packages (like the lab)
 ```
 gr/hua/dit/mycitygov/
-├── config/            settings classes ✅
+├── config/            settings classes
 ├── core/model/        tables (entities)
 ├── core/repository/   database access
 ├── core/service/      use cases + business rules
 ├── core/security/     users from the database for login (replace the demo users)
 ├── core/port/         calls to outside systems
 ├── web/rest/          REST API (JSON)
-└── web/ui/            web pages ✅
+└── web/ui/            web pages
 ```
-✅ = exists. Flow: web → service → repository / port.
+Flow: web → service → repository / port.
 
 ## Never commit
 `target/` · `.idea/` · `.vscode/` · `.env` · `.github/modernize/` · `HELP.md`
