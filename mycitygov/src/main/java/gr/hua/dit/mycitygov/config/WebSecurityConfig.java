@@ -28,7 +28,7 @@ public class WebSecurityConfig {
                         "/login",
                         "/css/**",
                         "/js/**",
-                        "/actuator/health"
+                        "/actuator/health/**"
                 ).permitAll()
 
                 // Citizen pages
