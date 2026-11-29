@@ -1,6 +1,6 @@
-package gr.hua.dit.citygov.repository;
+package gr.hua.dit.mycitygov.repository;
 
-import gr.hua.dit.citygov.model.Appointment;
+import gr.hua.dit.mycitygov.model.Appointment;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.LocalDateTime;
