@@ -1,7 +1,7 @@
-package gr.hua.dit.citygov.repository;
+package gr.hua.dit.mycitygov.repository;
 
-import gr.hua.dit.citygov.model.CitizenRequest;
-import gr.hua.dit.citygov.model.RequestStatus;
+import gr.hua.dit.mycitygov.model.CitizenRequest;
+import gr.hua.dit.mycitygov.model.RequestStatus;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.time.LocalDate;
