@@ -1,6 +1,6 @@
-package gr.hua.dit.citygov.repository;
+package gr.hua.dit.mycitygov.repository;
 
-import gr.hua.dit.citygov.model.RequestComment;
+import gr.hua.dit.mycitygov.model.RequestComment;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;
