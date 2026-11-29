@@ -10,7 +10,8 @@ spring:
 management:
   endpoint:
     health:
-      show-details: always
+      show-components: always           # everyone sees which part is UP/DOWN
+      show-details: when-authorized     # only logged-in users see what's inside
       group:
         readiness:
           include: readinessState,db
