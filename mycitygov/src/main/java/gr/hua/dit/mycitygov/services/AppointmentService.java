@@ -1,11 +1,11 @@
 package gr.hua.dit.mycitygov.service;
 
-import gr.hua.dit.citygov.exception.BusinessRuleException;
-import gr.hua.dit.citygov.exception.ResourceNotFoundException;
-import gr.hua.dit.citygov.model.Appointment;
-import gr.hua.dit.citygov.model.User;
-import gr.hua.dit.citygov.repository.AppointmentRepository;
-import gr.hua.dit.citygov.repository.UserRepository;
+import gr.hua.dit.mycitygov.exception.BusinessRuleException;
+import gr.hua.dit.mycitygov.exception.ResourceNotFoundException;
+import gr.hua.dit.mycitygov.model.Appointment;
+import gr.hua.dit.mycitygov.model.User;
+import gr.hua.dit.mycitygov.repository.AppointmentRepository;
+import gr.hua.dit.mycitygov.repository.UserRepository;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
