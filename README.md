@@ -7,7 +7,7 @@ Distributed Systems project 2026–27, Harokopio University of Athens.
 ## Team
 |   AM    | Name       | Area                                     |
 |---------|------------|------------------------------------------|
-| 2024078 |ΠΑΝΑΓΙΤΩΤΗΣ-ΑΝΤΩΝΙΟΣ ΠΑΠΑΔΟΠΟΥΛΟΣ | 2. FRONT DOOR
+| 2024078 |ΠΑΝΑΓΙΩΤΗΣ-ΑΝΤΩΝΙΟΣ ΠΑΠΑΔΟΠΟΥΛΟΣ | 2. FRONT DOOR
 | 2024142 | ΙΑΣΟΝΑΣ-ΡΑΦΑΗΛ ΜΠΑΚΟΣΚΑ |3. THE OUTSIDE CALL|
 | 2024040 | ΒΑΣΙΛΗΣ ΚΟΝΤΟΠΟΥΛΟΣ | 1. DATABASE CONFIGURATION|
 | 2024042 | ΘΑΛΑΣΣΗΣ-ΑΓΓΕΛΟΣ ΚΡΟΚΟΣ | 4. RUNNING AND CHECKING IT |
