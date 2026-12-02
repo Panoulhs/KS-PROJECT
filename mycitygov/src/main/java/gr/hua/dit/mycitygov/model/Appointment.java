@@ -55,3 +55,4 @@ public class Appointment {
     public LocalDateTime getSlotStart() { return slotStart; }
     public LocalDateTime getCreatedAt() { return createdAt; }
 }
+`
