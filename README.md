@@ -8,7 +8,7 @@ Distributed Systems project 2026–27, Harokopio University of Athens.
 |   AM    | Name       | Area                                     |
 |---------|------------|------------------------------------------|
 | 2024078 |
-| 2024142 |            ||
+| 2024142 | ΙΑΣΟΝΑΣ-ΡΑΦΑΗΛ ΜΠΑΚΟΣΚΑ |3. The outside call|
 | 2024040 | ΒΑΣΙΛΗΣ ΚΟΝΤΟΠΟΥΛΟΣ | 1. DATABASE CONFIGURATION|
 | 2024042 | ΘΑΛΑΣΣΗΣ-ΑΓΓΕΛΟΣ ΚΡΟΚΟΣ | 4. Running and checking it |
 
