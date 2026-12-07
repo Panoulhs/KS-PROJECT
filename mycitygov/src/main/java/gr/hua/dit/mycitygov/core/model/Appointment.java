@@ -1,4 +1,4 @@
-package gr.hua.dit.mycitygov.model;
+package gr.hua.dit.mycitygov.core.model;
 
 import jakarta.persistence.*;
 
@@ -55,4 +55,3 @@ public class Appointment {
     public LocalDateTime getSlotStart() { return slotStart; }
     public LocalDateTime getCreatedAt() { return createdAt; }
 }
-`

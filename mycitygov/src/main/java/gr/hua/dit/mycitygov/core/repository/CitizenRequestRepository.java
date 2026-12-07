@@ -1,4 +1,4 @@
-package gr.hua.dit.mycitygov.repository;
+package gr.hua.dit.mycitygov.core.repository;
 
 import gr.hua.dit.mycitygov.model.CitizenRequest;
 import gr.hua.dit.mycitygov.model.RequestStatus;
