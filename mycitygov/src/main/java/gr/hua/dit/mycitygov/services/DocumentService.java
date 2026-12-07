@@ -1,12 +1,12 @@
-package gr.hua.dit.citygov.services;
+package gr.hua.dit.mycitygov.services;
 
-import gr.hua.dit.citygov.exception.BusinessRuleException;
-import gr.hua.dit.citygov.exception.ResourceNotFoundException;
-import gr.hua.dit.citygov.model.CitizenRequest;
-import gr.hua.dit.citygov.model.Document;
-import gr.hua.dit.citygov.model.DocumentStatus;
-import gr.hua.dit.citygov.repository.CitizenRequestRepository;
-import gr.hua.dit.citygov.repository.DocumentRepository;
+import gr.hua.dit.mycitygov.exception.BusinessRuleException;
+import gr.hua.dit.mycitygov.exception.ResourceNotFoundException;
+import gr.hua.dit.mycitygov.model.CitizenRequest;
+import gr.hua.dit.mycitygov.model.Document;
+import gr.hua.dit.mycitygov.model.DocumentStatus;
+import gr.hua.dit.mycitygov.repository.CitizenRequestRepository;
+import gr.hua.dit.mycitygov.repository.DocumentRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
