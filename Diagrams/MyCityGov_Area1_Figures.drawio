@@ -1,0 +1,345 @@
+<mxfile host="app.diagrams.net" agent="MyCityGov-area1" pages="4">
+  <diagram id="fig1" name="Figure 1 - Use cases">
+    <mxGraphModel dx="1665" dy="995" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#999999;verticalAlign=top;fontStyle=1;fontSize=12;" value="MyCityGov" vertex="1">
+          <mxGeometry height="800" width="700" x="300" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a_visitor" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Visitor" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a_citizen" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Citizen" vertex="1">
+          <mxGeometry height="80" width="40" x="60" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="a_employee" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Employee" vertex="1">
+          <mxGeometry height="80" width="40" x="1060" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a_admin" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Admin" vertex="1">
+          <mxGeometry height="80" width="40" x="1060" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="a_system" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Scheduled job&#xa;(system)" vertex="1">
+          <mxGeometry height="80" width="40" x="630" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="nat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;" value="National system&#xa;(mock, port 8081)" vertex="1">
+          <mxGeometry height="80" width="220" x="1090" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC1&#xa;Register, log in, log out" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC2&#xa;Browse the catalogue" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC3&#xa;Submit request with documents" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC4&#xa;Follow my requests" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC5&#xa;Submit a problem report" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC6&#xa;Book or cancel an appointment" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="uc14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC14&#xa;Review or replace a document" vertex="1">
+          <mxGeometry height="60" width="200" x="340" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC7&#xa;Filter requests, see overdue" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC8&#xa;Assign, change status, comment" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC9&#xa;Approve or reject with a reason" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="uc10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC10&#xa;Handle appointments" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC11&#xa;Manage types, mapping, hours" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC12&#xa;See statistics" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="uc13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC13&#xa;Handle a problem report" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="uc15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=10;" value="UC15&#xa;Reconcile a lost answer" vertex="1">
+          <mxGeometry height="60" width="200" x="640" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="a_visitor" style="endArrow=none;html=1;" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="a_visitor" style="endArrow=none;html=1;" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="a_citizen" style="endArrow=none;html=1;" target="uc14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="a_employee" style="endArrow=none;html=1;" target="uc14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="a_admin" style="endArrow=none;html=1;" target="uc11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="a_admin" style="endArrow=none;html=1;" target="uc12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="a_system" style="endArrow=none;html=1;" target="uc15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="uc3" style="endArrow=open;dashed=1;html=1;fontSize=10;exitX=1;exitY=0.5;" target="nat" value="GET">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="uc9" style="endArrow=open;dashed=1;html=1;fontSize=10;exitX=1;exitY=0.5;" target="nat" value="POST">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig2" name="Figure 2 - Request states">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="" style="ellipse;fillColor=#000000;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="145" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="SUBMITTED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="110" y="130" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" value="ASSIGNED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="310" y="130" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="IN_PROGRESS" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="510" y="130" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" value="WAITING_FOR_CITIZEN" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="490" y="280" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="APPROVED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="730" y="60" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="REJECTED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="730" y="300" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="COMPLETED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="940" y="180" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" style="endArrow=block;html=1;" edge="1" parent="1" source="start" target="s1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="assign" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s1" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="start work" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s2" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="needs info" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s3" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="citizen answers" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s4" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="approve" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s3" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" value="reject" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s3" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" value="reject" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s4" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" value="reject" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s2" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p10" value="reject" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="s1" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p11" style="endArrow=block;html=1;" edge="1" parent="1" source="s5" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" style="endArrow=block;html=1;" edge="1" parent="1" source="s6" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig3" name="Figure 3 - Document lifecycle">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="450" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="d1" value="UPLOADED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="CHECKED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="120" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="ACCEPTED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="60" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="REJECTED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="200" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" value="ARCHIVED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="60" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="DELETED" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="890" y="60" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" value="employee opens it" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="d1" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" value="accept" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="d2" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" value="reject with reason" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="d2" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" value="request closed" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="d3" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q5" value="retention period" style="endArrow=block;html=1;fontSize=10;" edge="1" parent="1" source="d5" target="d6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6" value="new version from the citizen" style="endArrow=open;dashed=1;html=1;fontSize=10;curved=1;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="1" source="d4" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="fig4" name="Figure 4 - ERD">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t_dep" value="departments&#xa;id (PK)&#xa;name (UK)&#xa;description&#xa;active" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_usr" value="users&#xa;id (PK)&#xa;username (UK)&#xa;email (UK)&#xa;full_name&#xa;role&#xa;department_id (FK)&#xa;created_at" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="290" y="40" width="210" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="t_rt" value="request_types&#xa;id (PK)&#xa;name (UK)&#xa;department_id (FK)&#xa;max_processing_days&#xa;active" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t_rtd" value="request_type_documents&#xa;id (PK)&#xa;request_type_id (FK)&#xa;kind&#xa;mandatory" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="t_wh" value="working_hours&#xa;id (PK)&#xa;department_id (FK)&#xa;day_of_week&#xa;opens_at&#xa;closes_at&#xa;slot_minutes" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="210" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="t_app" value="appointments&#xa;id (PK)&#xa;citizen_id (FK)&#xa;department_id (FK)&#xa;slot_start&#xa;created_at" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="290" y="230" width="210" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t_req" value="citizen_requests&#xa;id (PK)&#xa;protocol_number (UK)&#xa;title&#xa;description&#xa;request_type_id (FK)&#xa;status&#xa;due_date&#xa;citizen_id (FK)&#xa;assigned_employee_id (FK)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;fontStyle=1;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="550" y="210" width="220" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_doc" value="documents&#xa;id (PK)&#xa;request_id (FK)&#xa;file_name&#xa;content_type&#xa;size_bytes&#xa;sha256&#xa;storage_key (UK)&#xa;status&#xa;replaces_document_id (FK)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="820" y="210" width="220" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_pr" value="problem_reports&#xa;id (PK)&#xa;citizen_id (FK)&#xa;category&#xa;description&#xa;location_text&#xa;status&#xa;department_id (FK)&#xa;assigned_employee_id (FK)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="430" width="220" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="t_com" value="request_comments&#xa;id (PK)&#xa;request_id (FK)&#xa;author_id (FK)&#xa;text&#xa;created_at" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="290" y="410" width="210" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="t_ext" value="external_actions&#xa;id (PK)&#xa;request_id (FK)&#xa;operation&#xa;idempotency_key (UK)&#xa;status&#xa;attempts&#xa;last_attempt_at&#xa;remote_reference" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="550" y="430" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="t_cnt" value="protocol_counters&#xa;year (PK)&#xa;last_value" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=4;fontSize=10;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="820" y="430" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="1:N holds" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_dep" target="t_usr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="1:N handles" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_dep" target="t_rt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" value="1:N requires" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_rt" target="t_rtd">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="1:N classifies" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_rt" target="t_req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r5" value="1:N submits" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_usr" target="t_req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r6" value="1:N assigned to" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_usr" target="t_req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r7" value="1:N has" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_req" target="t_doc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r8" value="1:N history" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_req" target="t_com">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r9" value="1:N writes" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_usr" target="t_com">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r10" value="1:N triggers" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_req" target="t_ext">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r11" value="1:N books" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_usr" target="t_app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r12" value="1:N receives" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_dep" target="t_app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r13" value="1:N opens" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_dep" target="t_wh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r14" value="1:N reports" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_usr" target="t_pr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r15" value="1:N handled by" style="edgeStyle=entityRelationEdgeStyle;startArrow=ERone;endArrow=ERmany;html=1;fontSize=9;" edge="1" parent="1" source="t_dep" target="t_pr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
