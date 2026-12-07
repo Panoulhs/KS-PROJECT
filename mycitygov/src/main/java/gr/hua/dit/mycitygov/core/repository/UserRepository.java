@@ -1,4 +1,4 @@
-package gr.hua.dit.mycitygov.repository;
+package gr.hua.dit.mycitygov.core.repository;
 
 import gr.hua.dit.mycitygov.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;

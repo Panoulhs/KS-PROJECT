@@ -1,4 +1,4 @@
-package gr.hua.dit.mycitygov.model;
+package gr.hua.dit.mycitygov.core.model;
 
 /**
  * Κύκλος ζωής εγγράφου:

@@ -1,4 +1,4 @@
-package gr.hua.dit.mycitygov.services;
+package gr.hua.dit.mycitygov.core.service;
 
 import gr.hua.dit.mycitygov.exception.BusinessRuleException;
 import gr.hua.dit.mycitygov.exception.ResourceNotFoundException;
