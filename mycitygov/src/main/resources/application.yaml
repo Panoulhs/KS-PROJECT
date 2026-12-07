@@ -11,7 +11,8 @@ management:
   endpoint:
     health:
       show-components: always           # everyone sees which part is UP/DOWN
-      show-details: when-authorized     # only logged-in users see what's inside
+      show-details: when-authorized
+      roles: ADMIN                      # "authorized" means: logged in AND has the ADMIN role
       group:
         readiness:
           include: readinessState,db
